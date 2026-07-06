@@ -1,0 +1,22 @@
+# Render Blueprint for the Snip API (backend).
+# In Render: New + → Blueprint → connect this repo. It reads this file.
+# Secrets are marked sync:false so you paste them in the dashboard.
+services:
+  - type: web
+    name: snip-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: MONGO_URI # Atlas connection string
+        sync: false
+      - key: REDIS_URL # Upstash rediss:// URL
+        sync: false
+      - key: JWT_SECRET # long random string
+        sync: false
+      - key: BASE_URL # this service's public URL, e.g. https://snip-api.onrender.com
+        sync: false
+      - key: FRONTEND_URL # your Vercel URL, e.g. https://snip-xxx.vercel.app
+        sync: false

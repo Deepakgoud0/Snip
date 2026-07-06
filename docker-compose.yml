@@ -1,0 +1,20 @@
+# Local dev dependencies: MongoDB + Redis.
+# Start with:  docker compose up -d
+# Stop with:   docker compose down   (add -v to also wipe data)
+services:
+  mongo:
+    image: mongo:7
+    container_name: snip-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - snip-mongo:/data/db
+
+  redis:
+    image: redis:7-alpine
+    container_name: snip-redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  snip-mongo:

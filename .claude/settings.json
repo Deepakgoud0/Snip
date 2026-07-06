@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs cat)",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_type",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "Bash(rm -f landing-light.png dashboard-light.png dashboard-dark.png)",
+      "Bash(rm -rf .playwright-mcp)",
+      "Bash(printf \"\\\\n# Playwright / local screenshots\\\\n.playwright-mcp/\\\\n*.local.png\\\\n\")",
+      "Bash(bunx tsc *)",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill)",
+      "Bash(bun add *)",
+      "Bash(curl --retry 20 --retry-delay 1 --retry-connrefused -s http://localhost:3000/health)"
+    ]
+  }
+}
