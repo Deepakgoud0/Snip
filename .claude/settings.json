@@ -13,7 +13,8 @@
       "Bash(lsof -ti:3000)",
       "Bash(xargs kill)",
       "Bash(bun add *)",
-      "Bash(curl --retry 20 --retry-delay 1 --retry-connrefused -s http://localhost:3000/health)"
+      "Bash(curl --retry 20 --retry-delay 1 --retry-connrefused -s http://localhost:3000/health)",
+      "WebFetch(domain:api.github.com)"
     ]
   }
 }

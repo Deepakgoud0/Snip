@@ -30,7 +30,8 @@ A portfolio project by Jagiryala Deepak Goud (full-stack SWE) to strengthen a pu
 - [x] Frontend scaffold + auth pages — Vite + React 19 + TS + Tailwind v4 (Throughput tokens) + TanStack Router/Query + dark mode + HopLine signature. Landing, Login, Register, Dashboard. Verified E2E in browser: register → dashboard → create link works; light + dark.
 - [x] Analytics API + dashboard page — Click model + UA/referrer parsing; redirect records clicks + Redis hit/miss counters; owner-scoped `/api/links/:code/analytics` (aggregation: over-time, referrers, devices, cache ratio). Frontend `/links/$code` page with Recharts (area/bar/donut) + cache panel. Verified in browser with real data.
 - [~] Deploy — cloud DBs verified (Atlas + Upstash connect & cache works end-to-end); deploy configs ready (`render.yaml`, `backend/Dockerfile`, `frontend/vercel.json`, prod CORS via `FRONTEND_URL`, `DEPLOY.md`). Remaining: push to GitHub → Render → Vercel (see `DEPLOY.md`).
-- [ ] README + live demo link
+- [x] README.md (features, mermaid architecture, stack, setup, engineering notes) + screenshots in docs/. Pushed to github.com/Deepakgoud0/Snip.
+- [ ] Live demo link (after Render + Vercel deploy) — add to README + GitHub About
 
 ## Deploy config (ready)
 Backend on Render (Docker/Bun) via `render.yaml` + `backend/Dockerfile`; env: MONGO_URI, REDIS_URL, JWT_SECRET, BASE_URL, FRONTEND_URL.
