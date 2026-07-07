@@ -2,7 +2,9 @@
 
 Shorten a link, then watch it work. Snip is a full-stack URL shortener with **Redis-cached redirects**, **self-implemented JWT auth**, and a **click-analytics dashboard** (traffic over time, referrers, devices, and a live cache-hit ratio).
 
-**Live demo:** _add your Vercel URL here after deploying_ · **Stack:** Bun · Elysia · MongoDB · Redis · React 19 · TypeScript
+**Live demo:** **[snip-pj53.vercel.app](https://snip-pj53.vercel.app)** · **Stack:** Bun · Elysia · MongoDB · Redis · React 19 · TypeScript
+
+> Note: the API is on Render's free tier, which sleeps after ~15 min idle — the first request may take ~30s to wake, then it's fast.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
